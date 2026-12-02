@@ -1,7 +1,7 @@
 <script type="x/template" id="vue-payment-provider-select">
     <fieldset>
         <legend>
-            <span class="d-none">{{ trans("Ceres::Template.checkoutChangeShippingProfileHint") }}</span>
+            <span class="d-nonef">{{ trans("Ceres::Template.checkoutChangeShippingProfileHint") }}</span>
         </legend>
         <div class="cmp cmp-method-list list mb-4" v-bind:class="{ 'error': showError }">
             <ul class="method-list component-loading" :class="{ 'is-loading': isBasketLoading || isCheckoutReadonly }">
