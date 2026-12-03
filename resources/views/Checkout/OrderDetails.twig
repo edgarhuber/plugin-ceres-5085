@@ -107,7 +107,40 @@
                             </change-payment-method>
                         {% endif %}
 
-                        Test
+                        <div id="cashinadvanceBankDetailsCustom" class="row">
+                          <div class="col-xs-12 col-sm-5">
+                            <strong>Bankdaten</strong>
+                          </div>
+                          <div class="col-xs-12 col-sm-7">
+                            <table border="0" cellpadding="0" style="width: 100%; border-collapse: collapse; display: block; border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">
+                              <tbody>
+                                <tr>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">Inhaber: </td>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">H2 Motors GmbH</td>
+                                </tr>
+                                <tr>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">Bank: </td>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">Volksbank Oberberg eG</td>
+                                </tr>
+                                <tr>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">IBAN: </td>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">DE76 3846 2135 0510 1440 15</td>
+                                </tr>
+                                <tr>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">BIC: </td>
+                                  <td style="border-width: medium !important; border-style: none !important; border-color: currentcolor !important; border-image: none !important;">GENODED1WIL</td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </div>
+                        </div>
+
+                        <hr>
+
+                        <div class="row">
+                          <strong class="col-xs-6 col-sm-5">Verwendungszweck</strong>
+                          <span class="col-xs-6 col-sm-7">Die Abwicklung der Bestellung erfolgt erst nach Zahlungseingang. Bitte geben Sie bei einer Überweisung folgenden Verwendungszweck an:<br><br><b>{{ orderData.order.id }}</b></span>
+                        </div>
 
                     </div>
 
