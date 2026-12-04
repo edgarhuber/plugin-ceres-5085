@@ -6,7 +6,7 @@
 {% set basketTotalsCurrency = totals.currency %}
 
 <div class="row">
-    <div class="col-xl-6">
+    <div class="col-lg-6">
         <div class="card mb-xl-0">
             <!-- ORDER -->
             <div class="card-header">
@@ -174,7 +174,7 @@
 
     </div>
 
-    <div class="col-xl-6">
+    <div class="col-lg-6">
         <div class="confirmation-order-list card card-body">
             {% for item in orderData.order.orderItems %}
                 {% if item.itemVariationId > 0 and not services.order.containsComponentPrefix(item.orderItemName) %}
