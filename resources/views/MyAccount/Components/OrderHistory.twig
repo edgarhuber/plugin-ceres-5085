@@ -115,7 +115,7 @@
                                             :current-template="{{ currentTemplate | json_encode() }}"
                                             :current-payment-method-name="{{ entry.paymentMethodName | json_encode() }}">
                                         </change-payment-method>
-                                        
+
                                     </div>
                                 </div>
                             </div>
@@ -127,7 +127,7 @@
 
             <!-- ORDER DETAILS MODAL -->
             <div class="modal fade" ref="orderDetails" v-if="currentOrder" tabindex="-1" role="dialog" aria-labelledby="modal-title" aria-modal="true">
-                <div class="modal-dialog modal-lg">
+                <div class="modal-dialog modal-xl">
                     <div class="modal-content">
                         <div class="modal-header">
                             <h3 id="modal-title" class="modal-title">{{ trans("Ceres::Template.orderHistoryOrderDetails") }}</h3>
