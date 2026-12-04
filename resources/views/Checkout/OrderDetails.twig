@@ -15,14 +15,14 @@
             <div class="card-body">
                 <div class="details">
                     <div class="row">
-                        <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationDate") }}</strong>
-                        <span class="col-6 col-sm-8">{{ orderData.order.createdAt | formatDateTime | date(trans("Ceres::Template.devDateTimeFormat")) }}</span>
+                        <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationDate") }}</strong>
+                        <span class="col-6 col-sm-7">{{ orderData.order.createdAt | formatDateTime | date(trans("Ceres::Template.devDateTimeFormat")) }}</span>
                     </div>
 
                     {% if orderData.status is defined and orderData.status is not empty %}
                         <div class="row">
-                            <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationStatus") }}</strong>
-                            <span class="col-6 col-sm-8">{{ orderData.status }}</span>
+                            <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationStatus") }}</strong>
+                            <span class="col-6 col-sm-7">{{ orderData.status }}</span>
                         </div>
                     {% endif %}
                 </div>
@@ -31,8 +31,8 @@
 
                 <div>
                     <div class="row">
-                        <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationInvoiceAddress") }}</strong>
-                        <div class="col-6 col-sm-8">
+                        <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationInvoiceAddress") }}</strong>
+                        <div class="col-6 col-sm-7">
                             <div>{{ orderData.order.billingAddress.name1 }}</div>
                             <div>{{ orderData.order.billingAddress | addressOptionType(12) }}</div>
                             <div>{{ orderData.order.billingAddress.name2 }} {{ orderData.order.billingAddress.name3 }}</div>
@@ -44,8 +44,8 @@
                     </div>
 
                     <div class="row mt-3">
-                        <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationShippingAddress") }}</strong>
-                        <span class="col-6 col-sm-8">
+                        <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationShippingAddress") }}</strong>
+                        <span class="col-6 col-sm-7">
                             {% if orderData.order.billingAddress.id == orderData.order.deliveryAddress.id %}
                                 <span>
                                     {{ trans("Ceres::Template.orderConfirmationSameAsInvoice") }}
@@ -78,16 +78,16 @@
                 {% if orderData.order.typeId == 1 or orderData.order.typeId == 8 %}
                     <div>
                         <div class="row">
-                            <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationPaymentMethod") }}</strong>
-                            <span class="col-6 col-sm-8" id="payment_name_{{ orderData.order.id }}">{{ orderData.paymentMethodName }}</span>
+                            <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationPaymentMethod") }}</strong>
+                            <span class="col-6 col-sm-7" id="payment_name_{{ orderData.order.id }}">{{ orderData.paymentMethodName }}</span>
                         </div>
                         <div class="row">
-                            <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationPaymentStatus") }}</strong>
+                            <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationPaymentStatus") }}</strong>
                             {% set paymentMethodId = -1 %}
                             {% for propertyKey in orderData.order.properties %}
                                 {% if orderData.order.properties[loop.index0].typeId == 4 %}
                                     {% set paymentStatus = entry.order.properties[loop.index0].value %}
-                                    <span class="col-6 col-sm-8" id="payment_state_{{ orderData.order.id }}">{{ trans("Ceres::Template.orderConfirmationPaymentStatus_" ~ orderData.order.properties[loop.index0].value) }}</span>
+                                    <span class="col-6 col-sm-7" id="payment_state_{{ orderData.order.id }}">{{ trans("Ceres::Template.orderConfirmationPaymentStatus_" ~ orderData.order.properties[loop.index0].value) }}</span>
                                 {% elseif orderData.order.properties[loop.index0].typeId == 3 %}
                                     {% set paymentMethodId = orderData.order.properties[loop.index0].value %}
                                 {% endif %}
@@ -110,10 +110,10 @@
                         <hr>
 
                         <div id="cashinadvanceBankDetailsCustom" class="row">
-                          <div class="col-xs-12 col-sm-4">
+                          <div class="col-xs-12 col-sm-5">
                             <strong>Bankdaten</strong>
                           </div>
-                          <div class="col-xs-12 col-sm-8">
+                          <div class="col-xs-12 col-sm-7">
                             <table border="0" cellpadding="0">
                               <tbody>
                                 <tr>
@@ -140,8 +140,8 @@
                         <hr>
 
                         <div class="row">
-                          <strong class="col-xs-6 col-sm-4">Verwendungszweck</strong>
-                          <span class="col-xs-6 col-sm-8">Die Abwicklung der Bestellung erfolgt erst nach Zahlungseingang. Bitte geben Sie bei einer Überweisung folgenden Verwendungszweck an:<br><br><b>{{ orderData.order.id }}</b></span>
+                          <strong class="col-xs-6 col-sm-5">Verwendungszweck</strong>
+                          <span class="col-xs-6 col-sm-7">Die Abwicklung der Bestellung erfolgt erst nach Zahlungseingang. Bitte geben Sie bei einer Überweisung folgenden Verwendungszweck an:<br><br><b>{{ orderData.order.id }}</b></span>
                         </div>
 
                     </div>
@@ -164,8 +164,8 @@
 
                     {% if shippingDate %}
                         <div class="row">
-                            <strong class="col-6 col-sm-4">{{ trans("Ceres::Template.orderConfirmationEstimatedShippingDate") }}</strong>
-                            <span class="col-6 col-sm-8">{{ shippingDate | date(trans("Ceres::Template.devDateFormat")) }}</span>
+                            <strong class="col-6 col-sm-5">{{ trans("Ceres::Template.orderConfirmationEstimatedShippingDate") }}</strong>
+                            <span class="col-6 col-sm-7">{{ shippingDate | date(trans("Ceres::Template.devDateFormat")) }}</span>
                         </div>
                     {% endif %}
 
