@@ -1,4 +1,4 @@
-<div class="text-center mb-4">
+<div class="text-center mb-4 px-sm-5 px-md-3 px-lg-3 px-xl-5">
   <h1 class="h3 mb-1">{{ trans("Ceres::Template.softLoginTitle") }}</h6>
   {% if orderInputType == 'postcode' %}
       {{ trans("Ceres::Template.softLoginDescriptionPostcode") }}
@@ -10,13 +10,6 @@
 <form method="POST" action="{{ confirmation_softlogin_action() }}">
     <div class="input-unit">
         {{ confirmation_softlogin_fields(orderId, orderAccessKey) }}
-        <label for="order_{{ orderInputType }}">
-            {% if orderInputType == 'postcode' %}
-                {{ trans("Ceres::Template.softLoginInputLabelPostcode") }}
-            {% else %}
-                {{ trans("Ceres::Template.softLoginInputLabelName") }}
-            {% endif %}
-        </label>
     </div>
     <button type="submit" class="btn btn-primary btn-appearance btn-block">
         {{ trans('Ceres::Template.softLoginSubmitLabel') }}
