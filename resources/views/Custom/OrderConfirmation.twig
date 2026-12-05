@@ -37,7 +37,7 @@
         {% set overrideConfirmation = LayoutContainer.show("Ceres::OrderConfirmation.Override") %}
         {% set addContentAfterOrderDetailsRow = LayoutContainer.show("Ceres::OrderConfirmation.AddContentAfterOrderDetailsRow") %}
         {% if overrideConfirmation|trim is empty %}
-        <section class="bg-primary-3 p-0">
+        <section class="bg-primary-3 pb-0">
             <div class="page-content myaccount container-max">
 
                 {{ LayoutContainer.show("Ceres::OrderConfirmation.BeforeOrderDetails", data.order) }}
