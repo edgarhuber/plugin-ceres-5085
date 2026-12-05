@@ -9,10 +9,10 @@
     <div class="col-lg-6">
         <div class="card mb-lg-0">
             <!-- ORDER -->
-            <div class="card-header">
-                <h5 class="mb-0">{{ trans("Ceres::Template.orderConfirmationOrderId") }} {{ orderData.order.id }}</h5>
-            </div>
+
             <div class="card-body text-small">
+                <h3>{{ trans("Ceres::Template.orderConfirmationOrderId") }} {{ orderData.order.id }}</h3>
+                <p>Vielen Dank! Ihr Anliegen wird bearbeitet. Hier finden Sie eine Zusammenfassung:</p>
                 <div class="details">
                     <div class="row">
                         <strong class="col-6 col-sm-5 col-xl-4">{{ trans("Ceres::Template.orderConfirmationDate") }}</strong>
@@ -127,11 +127,9 @@
                             </div>
                             <div class="row">
                                 <strong class="col-6 col-sm-5 col-xl-4">BIC</strong>
-                                <span class="col-6 col-sm-7 col-xl-8">GENODED1WIL</span>
+                                <span class="col-6 col-sm-7 col-xl-8">GENODED1WIL<br><br></span>
                             </div>
                         </div>
-
-                        <hr>
 
                         <div class="verwendungszweck">
                             <div class="row">
