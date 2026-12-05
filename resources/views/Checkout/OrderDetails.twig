@@ -6,11 +6,11 @@
 {% set basketTotalsCurrency = totals.currency %}
 
 <div class="row">
-    <div class="col-lg-6">
+    <div class="col-lg-7">
         <div class="card mb-lg-0">
             <!-- ORDER -->
 
-            <div class="card-body text-small">
+            <div class="card-body">
                 <h3>{{ trans("Ceres::Template.orderConfirmationOrderId") }} {{ orderData.order.id }}</h3>
                 <p>Vielen Dank! Ihr Anliegen wird bearbeitet. Hier finden Sie eine Zusammenfassung:</p>
                 <div class="details pt-3">
@@ -172,8 +172,9 @@
 
     </div>
 
-    <div class="col-lg-6">
+    <div class="col-lg-5">
         <div class="confirmation-order-list card card-body">
+        <h3>Positionen</h3>
             {% for item in orderData.order.orderItems %}
                 {% if item.itemVariationId > 0 and not services.order.containsComponentPrefix(item.orderItemName) %}
                     {% set currentVariationId = item.itemVariationId | trimNewlines %}
