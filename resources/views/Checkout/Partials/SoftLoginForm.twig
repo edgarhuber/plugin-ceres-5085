@@ -8,8 +8,9 @@
 </div>
 
 <form method="POST" action="{{ confirmation_softlogin_action() }}">
-    <div class="input-unit">
-        {{ confirmation_softlogin_fields(orderId, orderAccessKey) }}
+    <div class="form-group">
+        {% set softLoginFields = confirmation_softlogin_fields(orderId, orderAccessKey) %}
+        {{ softLoginFields | replace({'<input type="text"': '<input type="text" class="form-control" placeholder="Postleitzahl eingeben"'}) | raw }}
     </div>
     <button type="submit" class="btn btn-primary btn-appearance btn-block">
         {{ trans('Ceres::Template.softLoginSubmitLabel') }}
