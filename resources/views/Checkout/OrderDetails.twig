@@ -13,7 +13,7 @@
             <div class="card-body text-small">
                 <h3>{{ trans("Ceres::Template.orderConfirmationOrderId") }} {{ orderData.order.id }}</h3>
                 <p>Vielen Dank! Ihr Anliegen wird bearbeitet. Hier finden Sie eine Zusammenfassung:</p>
-                <div class="details">
+                <div class="details pt-3">
                     <div class="row">
                         <strong class="col-6 col-sm-5 col-xl-4">{{ trans("Ceres::Template.orderConfirmationDate") }}</strong>
                         <span class="col-6 col-sm-7 col-xl-8">{{ orderData.order.createdAt | formatDateTime | date(trans("Ceres::Template.devDateTimeFormat")) }}</span>
