@@ -245,3 +245,21 @@
 {{ footerContainer | raw }}
 
 {% endif %}
+
+<script>
+function toggleCookieBanner() {
+    const cookieBar = document.getElementById('cookiecustom');
+    if (!cookieBar) return;
+
+    // 1. Wenn das Banner geschlossen ist (hat die Klasse 'out'), öffnen wir es
+    if (cookieBar.classList.contains('out')) {
+        const openBtn = cookieBar.querySelector('a');
+        if (openBtn) openBtn.click();
+    }
+    // 2. Wenn das Banner offen ist, speichern wir die aktuelle Auswahl, um es sauber zu schließen
+    else {
+        const saveBtn = cookieBar.querySelector('[data-testing="cookie-bar-save"]');
+        if (saveBtn) saveBtn.click();
+    }
+}
+</script>
