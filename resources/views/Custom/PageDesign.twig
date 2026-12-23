@@ -42,6 +42,16 @@
 
 <body class="{{ bodyClasses | join(' ') }} {% if request.get('openBasketPreview') == 1 %} basket-open{% endif %}">
 
+<section class="py-0 bg-primary">
+    <div class="container">
+        <div class="row justify-content-between align-items-center text-center">
+          <div class="col-12 text-small text-light py-2 text-center">
+            <span>Wir machen vom 24. Dezember - 3. Januar Betriebsferien </span>
+          </div>
+        </div>
+    </div>
+</section>
+
 {{ LayoutContainer.show("Ceres::PageDesign.AfterOpeningBodyTag") }}
 
 <script>
